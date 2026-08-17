@@ -1,0 +1,28 @@
+{
+  "name": "skeleton-svelte-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MCP server that gives coding agents focused access to Skeleton's Svelte documentation.",
+  "type": "module",
+  "bin": {
+    "skeleton-svelte-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "check": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.0.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
