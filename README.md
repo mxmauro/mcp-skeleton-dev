@@ -49,6 +49,7 @@ Then configure Codex to install and run that immutable release through `npx`:
 [mcp_servers.skeleton-svelte]
 command = "npx"
 args = [
+  "--allow-git=all",
   "--yes",
   "--package=github:mxmauro/mcp-skeleton-dev#v0.1.1",
   "skeleton-svelte-mcp"
