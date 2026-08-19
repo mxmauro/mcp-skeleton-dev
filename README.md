@@ -39,8 +39,8 @@ The server uses stdout exclusively for MCP JSON-RPC; operational logs must go to
 The compiled `dist/` folder is intentionally committed, so Codex can download and run a tagged GitHub release without a local clone. Create and push a Git tag that matches the release, for example:
 
 ```sh
-git tag v0.1.0
-git push origin v0.1.0
+git tag v0.1.1
+git push origin v0.1.1
 ```
 
 Then configure Codex to install and run that immutable release through `npx`:
@@ -50,12 +50,12 @@ Then configure Codex to install and run that immutable release through `npx`:
 command = "npx"
 args = [
   "--yes",
-  "--package=github:mxmauro/mcp-skeleton-dev#v0.1.0",
+  "--package=github:mxmauro/mcp-skeleton-dev#v0.1.1",
   "skeleton-svelte-mcp"
 ]
 ```
 
-`v0.1.0` is a Git tag, not merely the `version` value in `package.json`. Every tagged release must include `package.json`, `package-lock.json`, and a freshly built `dist/` directory. Node.js, npm, GitHub access, and network access are required on the machine where Codex starts the server.
+`v0.1.1` is a Git tag, not merely the `version` value in `package.json`. Every tagged release must include `package.json`, `package-lock.json`, and a freshly built `dist/` directory. Node.js, npm, GitHub access, and network access are required on the machine where Codex starts the server.
 
 ## License
 
